@@ -1,0 +1,27 @@
+{
+   "action": {
+      "default_icon": {
+         "16": "icons/surebet-16.png",
+         "32": "icons/surebet-32.png"
+      },
+      "default_title": "Surebet"
+   },
+   "background": {
+      "service_worker": "background/bg.js"
+   },
+   "description": "Searches and adds to betslip odds links clicked at surebet.com",
+   "homepage_url": "https://surebet.com",
+   "host_permissions": [ "\u003Call_urls>" ],
+   "icons": {
+      "128": "icons/surebet-128.png",
+      "32": "icons/surebet-32.png",
+      "48": "icons/surebet-48.png",
+      "96": "icons/surebet-96.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvxjLXxt4xBqoEqnRR997XaziUjtPREBbaQvSm8WsqeML9mB29kkaCYjO/rNXUBxdrBRTC1qSKMWPHdhe36Cyk9m5YS7o+RlIqdKcE3SuiA/JG5TzNRxriINx/RiY8a16r8IOQTMih3GC/LlTeRkNh9/XDmEhjaoPO1J6VlawsBG0qnqnR00GaNZEdDb9HCQQXvLAylTFZyOuwvZ72PDDkycfejPgJ0iMP7r04iIY8SYKkEInGxrEEnOulfiHw6LghOcFQv7j0a+IF+g0o7ZegKt0X019FhuHqkCOaJBJIejnfrMWnfSBeiyqtL1vM7B3/RtmJbnb3Mb6dJFugIPncwIDAQAB",
+   "manifest_version": 3,
+   "name": "SureBetSlip",
+   "permissions": [ "storage", "activeTab", "tabs", "webNavigation", "webRequest", "declarativeNetRequest", "alarms", "scripting" ],
+   "update_url": "https://files.surebet.com/plugin/chrome/updates.xml",
+   "version": "0.2.43"
+}
